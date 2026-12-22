@@ -10,7 +10,7 @@ cloudpickle==2.2.1
 colorama==0.4.6
 crayons==0.4.0
 distlib==0.3.6
-docutils==0.20
+docutils==0.23.1
 doit==0.36.0
 filelock==3.20.3
 ghp-import2==1.0.1
